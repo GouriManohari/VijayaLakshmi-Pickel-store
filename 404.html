@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Vijaya Lakshmi Pickle Store</title>
+  <script type="text/javascript">
+    var pathSegments = window.location.pathname.split('/').filter(Boolean);
+    var redirectTo = '/VijayaLakshmi-Frontend-Portfolio/';
+    
+    // Reconstruct the path, keeping the base path but redirecting to index.html
+    if (pathSegments.length > 1) {
+      redirectTo += pathSegments.slice(1).join('/');
+    }
+    
+    sessionStorage.redirect = redirectTo;
+    window.location.href = '/VijayaLakshmi-Frontend-Portfolio/';
+  </script>
+</head>
+<body>
+</body>
+</html>
