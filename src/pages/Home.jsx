@@ -1,10 +1,12 @@
 import { Link } from "react-router-dom"
 import { FiArrowRight, FiStar, FiTruck, FiShield } from "react-icons/fi"
 
+const baseUrl = import.meta.env.BASE_URL
+
 const featuredProducts = [
-  { id: 1, name: "Avakaya (Mango Pickle)", price: 299, image: "/avakaya-mango-pickle.png", description: "Authentic Avakaya - tangy & spicy raw mango pickle" },
-  { id: 2, name: "Lemon Pickle", price: 199, image: "/lemon-pickle.png", description: "Fresh lemon pickle with mustard oil & spices" },
-  { id: 3, name: "Mixed Vegetable Pickle", price: 349, image: "/mixed-vegetable-pickle.png", description: "Colorful medley of carrots, cauliflower & mango" },
+  { id: 1, name: "Avakaya (Mango Pickle)", price: 299, image: `${baseUrl}avakaya-mango-pickle.png`, description: "Authentic Avakaya - tangy & spicy raw mango pickle" },
+  { id: 2, name: "Lemon Pickle", price: 199, image: `${baseUrl}lemon-pickle.png`, description: "Fresh lemon pickle with mustard oil & spices" },
+  { id: 3, name: "Mixed Vegetable Pickle", price: 349, image: `${baseUrl}mixed-vegetable-pickle.png`, description: "Colorful medley of carrots, cauliflower & mango" },
 ]
 
 function Home() {
@@ -21,7 +23,7 @@ function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-6">
             <div className="flex justify-center mb-1">
-              <img src="/lotus-logo.png" alt="Vijaya Lakshmi Logo" className="h-28 md:h-36 w-auto" />
+              <img src={`${baseUrl}lotus-logo.png`} alt="Vijaya Lakshmi Logo" className="h-28 md:h-36 w-auto" />
             </div>
             <h1 className="text-5xl md:text-7xl font-bold leading-tight text-amber-300 -mt-2">
               Authentic Homemade Pickles

@@ -2,12 +2,14 @@ import { Link } from "react-router-dom"
 import { FiPhone, FiMail, FiMapPin } from "react-icons/fi"
 
 function Footer() {
+  const baseUrl = import.meta.env.BASE_URL
+  
   return (
     <footer className="bg-pickle-900 text-pickle-200">
       <div className="max-w-7xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
         <div>
           <div className="flex items-center gap-2 mb-4">
-            <img src="/lotus-logo.png" alt="Vijaya Lakshmi Logo" className="h-8 w-8" />
+            <img src={`${baseUrl}lotus-logo.png`} alt="Vijaya Lakshmi Logo" className="h-8 w-8" />
             <h3 className="text-xl font-bold text-amber-400">Vijaya Lakshmi</h3>
           </div>
           <p className="text-sm leading-relaxed">

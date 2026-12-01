@@ -9,6 +9,7 @@ function Navbar() {
   const { user, logout } = useAuth()
   const { cartCount } = useCart()
   const navigate = useNavigate()
+  const baseUrl = import.meta.env.BASE_URL
 
   const handleLogout = () => {
     logout()
@@ -28,7 +29,7 @@ function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <Link to="/" className="flex items-center gap-3 hover:opacity-90 transition-opacity">
-            <img src="/logo.png" alt="Vijaya Lakshmi Pickle Store" className="h-16 w-auto flex-shrink-0" />
+            <img src={`${baseUrl}logo.png`} alt="Vijaya Lakshmi Pickle Store" className="h-16 w-auto flex-shrink-0" />
           </Link>
 
           <div className="hidden md:flex items-center gap-6">
