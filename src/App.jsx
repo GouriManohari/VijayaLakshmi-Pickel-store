@@ -19,10 +19,12 @@ import ManageProducts from "./pages/admin/ManageProducts"
 import ManageOrders from "./pages/admin/ManageOrders"
 
 function App() {
+  const basename = import.meta.env.PROD ? '/VijayaLakshmi-Frontend-Portfolio/' : '/'
+  
   return (
     <AuthProvider>
       <CartProvider>
-        <Router>
+        <Router basename={basename}>
           <div className="min-h-screen flex flex-col bg-white">
             <Navbar />
             <main className="flex-1">
