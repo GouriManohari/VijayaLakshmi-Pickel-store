@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
+import { HashRouter as Router, Routes, Route } from "react-router-dom"
 import { Toaster } from "react-hot-toast"
 import { AuthProvider } from "./context/AuthContext"
 import { CartProvider } from "./context/CartContext"
@@ -19,12 +19,10 @@ import ManageProducts from "./pages/admin/ManageProducts"
 import ManageOrders from "./pages/admin/ManageOrders"
 
 function App() {
-  const basename = import.meta.env.PROD ? '/VijayaLakshmi-Frontend-Portfolio/' : '/'
-  
   return (
     <AuthProvider>
       <CartProvider>
-        <Router basename={basename}>
+        <Router>
           <div className="min-h-screen flex flex-col bg-white">
             <Navbar />
             <main className="flex-1">
